@@ -10,3 +10,5 @@ Esse repositório contém alguns exercícios para a parte prática da disciplina
 4. Adicione apenas o arquivo da resposta (não deve modificar o arquivo de testes)
 5. git commit -m "Adiciona Resolução da Atividade [Número ou Nome] pelo Aluno [Seu Nome]"
 6. Faça um Pull Request
+
+:octocat:
