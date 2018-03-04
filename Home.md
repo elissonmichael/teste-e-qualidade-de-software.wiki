@@ -8,7 +8,7 @@ Esse repositório contém alguns exercícios para a parte prática da disciplina
 2. Use git clone
 3. Resolva a questão, certifique-se de que todos os testes estão passando
 4. Adicione apenas o arquivo da resposta (não deve modificar o arquivo de testes)
-5. git commit -m "Adiciona Resolução da Atividade [Número ou Nome] pelo Aluno [Seu Nome]"
+5. git commit -m "Adiciona Resolução da Atividade #[Número da Issue] pelo Aluno [Seu Nome]"
 6. Faça um Pull Request
 
 :octocat:
